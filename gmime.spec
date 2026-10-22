@@ -19,7 +19,7 @@
 Summary:	The libGMIME library
 Name:		gmime
 Version:	3.2.15
-Release:	6
+Release:	7
 License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://spruce.sourceforge.net/gmime
